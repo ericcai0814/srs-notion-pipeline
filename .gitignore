@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# 本地 secret（絕對不 commit）
+.env
+.mcp.json
+*.local.json
+
+# Python bytecode
+__pycache__/
+*.pyc

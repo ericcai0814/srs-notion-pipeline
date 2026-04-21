@@ -1,0 +1,18 @@
+{
+  "_comment": "Notion publish mapping。每個 batch 一組設定。child_page_id 是 Notion 子頁面 UUID（使用者在 Notion UI 手動建立 child page 後，從 URL 抽 32 字元 hex 填入）。source_base_dir / assets_base_dir / output_base_dir 是目錄名稱（相對於 {batch}-SRS/），省略則 fallback 為 'src' / 'assets' / 'output'。output_filename 是合併文件的檔名（省略則 fallback 為 'requirements-{batch}.md'）。images 物件的 key 是相對於 {batch}-SRS/{assets_base_dir}/ 的路徑，value 為 {md5, file_upload_id, uploaded_at}，由 notion-upload-image.js 自動管理，手動編輯會被 script 覆寫。",
+  "batches": {
+    "{BATCH_ID}": {
+      "source_base_dir": "01_src",
+      "assets_base_dir": "02_assets",
+      "output_base_dir": "00_output",
+      "output_filename": "需求說明文件{BATCH_ID}.md",
+      "sandbox": {
+        "child_page_id": null,
+        "child_page_url": null,
+        "last_synced_at": null,
+        "last_synced_source_md5": null
+      },
+      "images": {}
+    }
+  }
+}
